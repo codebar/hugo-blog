@@ -11,3 +11,5 @@ hugo_stats.json
 # Temporary files
 octopress-manual-cleanup.txt
 url-mapping.txt
+
+node_modules/
