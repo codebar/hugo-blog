@@ -1,6 +1,6 @@
 ---
 title: "Why system design matters more than ever for beginners in the AI era"
-date: 2026-012-15T09:00:00.000Z
+date: 2026-12-15T09:00:00.000Z
 author: "Federica Zuccarello"
 tags: ["blog", "system-design", "software-development", "beginners", "coaching"]
 summary: "Writing code has become easier than ever with AI. Here is why learning system design early helps you connect the pieces, and how a visual map can make it less intimidating."
