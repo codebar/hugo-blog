@@ -8,7 +8,7 @@ summary: "Writing code has become easier than ever with AI. Here is why learning
 
 Writing code has never been faster. With AI tools able to generate functions, components, and boilerplate in seconds, getting something running on your screen takes a fraction of the time it used to.
 
-Because writing syntax is easier now, the real challenge for newer developers has shifted. It is no longer just *"Can I write this code?"*—it is *"How do all these parts fit together, and what happens when real users start using it?"*
+Because writing syntax is easier now, the real challenge for newer developers has shifted. It is no longer just *"Can I write this code?"*, it is *"How do all these parts fit together, and what happens when real users start using it?"*
 
 That is where **system design** comes in. Even if you are early in your coding journey, understanding the big picture is becoming one of the most valuable skills you can build.
 
@@ -34,7 +34,7 @@ Learning basic system design helps you:
 
 #### A 5-step visual way to approach system design
 
-Instead of trying to memorize every distributed systems term at once, it helps to break system design down into five connected stages—the same structure I used in my [full architecture diagram](https://github.com/FedericaZuccarello/visual-system-design-and-architecture-trade-offs/blob/main/assets/FullSystemDesign.svg).
+Instead of trying to memorize every distributed systems term at once, it helps to break system design down into five connected stages, the same structure I used in my [full architecture diagram](https://github.com/FedericaZuccarello/visual-system-design-and-architecture-trade-offs/blob/main/assets/FullSystemDesign.svg).
 
 **1. Requirements & scope (ask before you build)**
 
